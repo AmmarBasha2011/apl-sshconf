@@ -1,0 +1,20 @@
+{
+  "name": "sshconf",
+  "package": "sshconf",
+  "version": "1.0.0",
+  "title": "مكتبة sshconf — مكتبة sshconf للغة APL للغة APL",
+  "description": "مكتبة sshconf للغة APL. كلمات عربية للغة APL تلف حزمة sshconf.",
+  "entry": "sshconf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sshconf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sshconf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sshconf"
+}
