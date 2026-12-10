@@ -3,7 +3,7 @@
  "package": "sshconf",
  "version": "1.0.0",
  "title": "مكتبة sshconf للغة APL",
- "description": "مكتبة sshconf للغة APL. كلمات عربية للغة APL تلف حزمة sshconf.",
+ "description": "قراءة ملفات إعداد SSH وتعديلها بأسماء عربية: المضيفون والخيارات.",
  "entry": "sshconf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
